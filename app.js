@@ -144,7 +144,7 @@
   screens.intro = function () {
     var I = C.intro;
     app.innerHTML = '<section class="screen">' + hero() +
-      '<div class="stack" style="margin-top:4px"><span class="eyebrow">' + I.eyebrow + '</span><h1>' + I.title + '</h1><p class="lead">' + I.text + '</p></div>' +
+      '<div class="stack" style="margin-top:4px"><h1>' + I.title + '</h1><p class="lead">' + I.text + '</p></div>' +
       '<form id="f" novalidate><div class="fields">' +
       '<label class="row"><span class="key">Y =</span><input class="coord" id="y" inputmode="decimal" autocomplete="off" placeholder="000 000"><span class="unit">S-JTSK, m</span></label>' +
       '<label class="row"><span class="key">X =</span><input class="coord" id="x" inputmode="decimal" autocomplete="off" placeholder="0 000 000"><span class="unit">S-JTSK, m</span></label>' +
