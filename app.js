@@ -210,7 +210,7 @@
       '<div class="question"><h1 class="q">' + Q.q + '</h1></div>' +
       (Q.image === 'byk' ? '<div class="figure">' + BYK + '</div>' : '') +
       '<div class="answers' + (Q.grid ? ' grid' : '') + '">' +
-      order.map(function (o, i) { return '<button class="answer" type="button" data-i="' + i + '"><span class="key">' + 'ABCD'[i] + '</span><span>' + esc(o.t) + '</span></button>'; }).join('') +
+      order.map(function (o, i) { return '<button class="answer" type="button" data-i="' + i + '"><span class="key">' + 'abcd'[i] + ')</span><span>' + esc(o.t) + '</span></button>'; }).join('') +
       '</div><div id="fb"></div><div class="spacer"></div><div id="act" class="actions"></div></section>' + footRidges();
     var btns = app.querySelectorAll('.answer');
     var tries = 0;
