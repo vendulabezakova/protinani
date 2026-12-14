@@ -98,10 +98,18 @@ window.CONTENT = {
     eyebrow: 'Skutečný dárek',
     title: 'Rébus byl jen začátek',
     text: 'Doufám, že sis luštění užil. Vymyslela jsem ho, protože skutečný dárek není nic, co rozbalíš hned. Je to společný zážitek, na který si pár měsíců počkáme: výlet do Beskyd a večer s průvodcem u dalekohledu.<br><br>A neboj, žádná noční turistika. Budeme stát u dalekohledu a průvodce nám bude ukazovat, co na obloze vidíme. 😄',
+    expectTitle: 'Co nás čeká',
+    expect: [
+      'zhruba dvouhodinový večerní program s průvodcem',
+      'pozorování velkými dalekohledy pod tmavou oblohou daleko od světel měst',
+      'galaxie, hvězdokupy, mlhoviny, Měsíc a planety',
+      'největší veřejně přístupný dalekohled v Česku'
+    ],
+    link: { text: 'Víc o DARK SKY Beskydy', url: 'https://www.darkskybeskydy.cz/' },
     question: 'Kdy pojedeme? Vyber si:',
     options: [
-      { id: 'jaro', title: 'Jaro', when: 'na jaře', text: 'dřív, přespíme na chatě v okolí Gruně a spojíme to s turistikou' },
-      { id: 'leto', title: 'Léto', when: 'v létě', text: 'až noci nebudou pod\u00a010\u00a0°C, abych ve spacáku nezmrzla, a přespíme pod širákem' }
+      { id: 'jaro', title: 'Jaro', when: 'na jaře', text: 'dřív, přespíme na chatě v okolí Gruně a spojíme to s turistikou', sky: 'Na obloze: vzdálené galaxie' },
+      { id: 'leto', title: 'Léto', when: 'v létě', text: 'až noci nebudou pod\u00a010\u00a0°C, abych ve spacáku nezmrzla, a přespíme pod širákem', sky: 'Na obloze: Mléčná dráha, mlhoviny a hvězdokupy' }
     ],
     button: 'Potvrdit volbu'
   },

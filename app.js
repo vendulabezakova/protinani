@@ -278,9 +278,11 @@
     var K2 = C.concept;
     app.innerHTML = '<section class="screen">' +
       '<div class="stack" style="margin-top:12px"><h1>' + K2.title + '</h1><p class="lead">' + K2.text + '</p></div>' +
+      (K2.expect && K2.expect.length ? '<div class="expect"><h2>' + K2.expectTitle + '</h2><ul>' + K2.expect.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul>' +
+        (K2.link ? '<a class="ext" href="' + K2.link.url + '" target="_blank" rel="noopener">' + K2.link.text + '</a>' : '') + '</div>' : '') +
       '<p style="margin-top:26px;font-weight:600">' + K2.question + '</p>' +
       '<div class="options">' + K2.options.map(function (o) {
-        return '<button type="button" class="option" data-id="' + o.id + '" aria-pressed="' + (state.choice === o.id) + '">' + ICONS[o.id] + '<b>' + o.title + '</b><span>' + o.text + '</span></button>';
+        return '<button type="button" class="option" data-id="' + o.id + '" aria-pressed="' + (state.choice === o.id) + '">' + ICONS[o.id] + '<b>' + o.title + '</b><span>' + o.text + '</span>' + (o.sky ? '<em class="sky">' + o.sky + '</em>' : '') + '</button>';
       }).join('') + '</div>' +
       '<div class="spacer"></div><div class="actions"><button class="btn" id="go"' + (state.choice ? '' : ' disabled') + '>' + K2.button + '</button></div></section>' + footRidges();
     var go2 = document.getElementById('go');
