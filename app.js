@@ -259,7 +259,7 @@
   }
 
   function envelopeScreen(E, n, next) {
-    app.innerHTML = '<section class="screen"><span class="eyebrow">' + E.eyebrow + '</span>' +
+    app.innerHTML = '<section class="screen">' +
       '<div class="envelope">' + envelopeSvg(n) + '</div>' +
       '<div class="stack"><h1>' + E.title + '</h1><p class="lead">' + E.text + '</p></div>' +
       '<div class="spacer"></div><div class="actions"><button class="btn" id="go">' + E.button + '</button></div></section>' + footRidges();
