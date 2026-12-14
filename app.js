@@ -146,8 +146,8 @@
     app.innerHTML = '<section class="screen">' + hero() +
       '<div class="stack" style="margin-top:4px"><span class="eyebrow">' + I.eyebrow + '</span><h1>' + I.title + '</h1><p class="lead">' + I.text + '</p></div>' +
       '<form id="f" novalidate><div class="fields">' +
-      '<label><span class="lab"><b>Y</b> S-JTSK, m</span><input class="coord" id="y" inputmode="decimal" autocomplete="off" placeholder="000 000"></label>' +
-      '<label><span class="lab"><b>X</b> S-JTSK, m</span><input class="coord" id="x" inputmode="decimal" autocomplete="off" placeholder="0 000 000"></label>' +
+      '<label class="row"><span class="key">Y =</span><input class="coord" id="y" inputmode="decimal" autocomplete="off" placeholder="000 000"><span class="unit">S-JTSK, m</span></label>' +
+      '<label class="row"><span class="key">X =</span><input class="coord" id="x" inputmode="decimal" autocomplete="off" placeholder="0 000 000"><span class="unit">S-JTSK, m</span></label>' +
       '</div><p class="small hint">' + I.hint + '</p><div id="res"></div>' +
       '<div class="spacer"></div><div class="actions"><button class="btn" type="submit">' + I.button + '</button></div></form></section>';
     var y = document.getElementById('y'), x = document.getElementById('x');
