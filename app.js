@@ -241,19 +241,20 @@
   screens.finale = function () {
     var F = C.finale;
     app.innerHTML = '<section class="screen">' +
-      '<div class="topbar"><span class="eyebrow">Všech 8 planet</span><span class="count">8 / 8</span></div>' +
+      '<div class="topbar"><span class="eyebrow">' + F.eyebrow + '</span><span class="count">8 / 8</span></div>' +
       progress(8) +
       '<div class="map-card">' + window.MAP_SVG + '</div>' +
-      '<div class="reveal stack"><span class="eyebrow">' + F.eyebrow + '</span><h1 class="big">' + F.title + '</h1><span class="sub">' + F.subtitle + '</span><p class="lead">' + F.text + '</p></div>' +
+      '<div class="reveal stack"><h1 class="big">' + F.title + '</h1><span class="sub">' + F.subtitle + '</span><p class="lead">' + F.text + '</p></div>' +
       (F.facts && F.facts.length ? '<div class="facts reveal"><h2>' + F.factsTitle + '</h2><ul>' + F.facts.map(function (f) { return '<li>' + f + '</li>'; }).join('') + '</ul></div>' : '') +
       '<div class="spacer"></div><div class="actions reveal"><button class="btn" id="go">' + F.button + '</button></div></section>';
     document.getElementById('go').onclick = function () { go('env2'); };
   };
 
   function envelopeSvg(n) {
-    return '<svg viewBox="0 0 220 150" aria-hidden="true"><rect x="4" y="4" width="212" height="142" rx="10" fill="#efe7d4"/>' +
-      '<path d="M4 14 L110 86 L216 14" fill="none" stroke="#cdbf9f" stroke-width="2"/>' +
-      '<path d="M4 146 L86 74 M216 146 L134 74" stroke="#ddd1b6" stroke-width="2"/>' +
+    return '<svg viewBox="0 0 220 150" aria-hidden="true"><defs><clipPath id="envclip' + n + '"><rect x="4" y="4" width="212" height="142" rx="10"/></clipPath></defs>' +
+      '<rect x="4" y="4" width="212" height="142" rx="10" fill="#efe7d4"/>' +
+      '<g clip-path="url(#envclip' + n + ')"><path d="M4 14 L110 86 L216 14" fill="none" stroke="#cdbf9f" stroke-width="2"/>' +
+      '<path d="M4 146 L86 74 M216 146 L134 74" stroke="#ddd1b6" stroke-width="2"/></g>' +
       '<circle cx="110" cy="86" r="22" fill="#c4572e"/><text x="110" y="95" text-anchor="middle" font-family="Zilla Slab, Georgia, serif" font-weight="600" font-size="26" fill="#fbe9d8">' + n + '</text></svg>';
   }
 
