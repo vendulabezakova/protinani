@@ -254,7 +254,7 @@
     return '<svg viewBox="0 0 220 150" aria-hidden="true"><rect x="4" y="4" width="212" height="142" rx="10" fill="#efe7d4"/>' +
       '<path d="M4 14 L110 86 L216 14" fill="none" stroke="#cdbf9f" stroke-width="2"/>' +
       '<path d="M4 146 L86 74 M216 146 L134 74" stroke="#ddd1b6" stroke-width="2"/>' +
-      '<circle cx="110" cy="86" r="22" fill="#c4572e"/><text x="110" y="95" text-anchor="middle" font-family="Fraunces, serif" font-weight="600" font-size="26" fill="#fbe9d8">' + n + '</text></svg>';
+      '<circle cx="110" cy="86" r="22" fill="#c4572e"/><text x="110" y="95" text-anchor="middle" font-family="Zilla Slab, Georgia, serif" font-weight="600" font-size="26" fill="#fbe9d8">' + n + '</text></svg>';
   }
 
   function envelopeScreen(E, n, next) {
@@ -270,7 +270,7 @@
   var ICONS = {
     jaro: '<svg viewBox="0 0 64 64"><rect x="29" y="34" width="6" height="22" rx="2" fill="#8a6a4a"/><circle cx="32" cy="26" r="16" fill="#f3c6d8"/><circle cx="22" cy="30" r="9" fill="#efb3cb"/><circle cx="42" cy="30" r="9" fill="#efb3cb"/><g fill="#fff">' +
       '<circle cx="26" cy="20" r="2"/><circle cx="38" cy="24" r="2"/><circle cx="31" cy="31" r="2"/></g></svg>',
-    leto: '<svg viewBox="0 0 64 64"><g fill="#f4f1e6"><circle cx="12" cy="12" r="1.6"/><circle cx="50" cy="9" r="1.2"/><circle cx="34" cy="16" r="1.4"/><circle cx="56" cy="22" r="1"/></g><path d="M8 54 L32 24 L56 54Z" fill="#f29a4a"/><path d="M32 24 L26 54 H38Z" fill="#7a3f15"/><line x1="4" y1="54" x2="60" y2="54" stroke="#4a5677" stroke-width="2"/></svg>'
+    leto: '<svg viewBox="0 0 64 64"><g fill="#f4f1e6"><circle cx="12" cy="12" r="1.6"/><circle cx="50" cy="9" r="1.2"/><circle cx="34" cy="16" r="1.4"/><circle cx="56" cy="22" r="1"/></g><path d="M8 54 L32 24 L56 54Z" fill="#d9a441"/><path d="M32 24 L26 54 H38Z" fill="#7a3f15"/><line x1="4" y1="54" x2="60" y2="54" stroke="#4a5677" stroke-width="2"/></svg>'
   };
 
   screens.concept = function () {
