@@ -258,9 +258,22 @@
       '<circle cx="110" cy="86" r="22" fill="#c4572e"/><text x="110" y="95" text-anchor="middle" font-family="Zilla Slab, Georgia, serif" font-weight="600" font-size="26" fill="#fbe9d8">' + n + '</text></svg>';
   }
 
+  function packageSvg(n) {
+    return '<svg viewBox="0 0 220 160" aria-hidden="true">' +
+      '<rect x="22" y="30" width="176" height="122" rx="6" fill="#d9c4a0"/>' +
+      '<rect x="22" y="30" width="176" height="22" rx="6" fill="#cbb38b"/>' +
+      '<rect x="22" y="46" width="176" height="6" fill="#cbb38b"/>' +
+      '<rect x="102" y="30" width="16" height="122" fill="#8a6a4a"/>' +
+      '<rect x="22" y="83" width="176" height="14" fill="#8a6a4a"/>' +
+      '<path d="M110 30 C 88 4, 62 12, 74 26 C 82 34, 100 32, 110 30 Z" fill="none" stroke="#7a5a3a" stroke-width="4" stroke-linejoin="round"/>' +
+      '<path d="M110 30 C 132 4, 158 12, 146 26 C 138 34, 120 32, 110 30 Z" fill="none" stroke="#7a5a3a" stroke-width="4" stroke-linejoin="round"/>' +
+      '<path d="M106 32 L94 52 M114 32 L126 52" stroke="#7a5a3a" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="110" cy="90" r="20" fill="#c4572e"/><text x="110" y="99" text-anchor="middle" font-family="Zilla Slab, Georgia, serif" font-weight="600" font-size="24" fill="#fbe9d8">' + n + '</text></svg>';
+  }
+
   function envelopeScreen(E, n, next) {
     app.innerHTML = '<section class="screen">' +
-      '<div class="envelope">' + envelopeSvg(n) + '</div>' +
+      '<div class="envelope">' + (E.icon === 'package' ? packageSvg(n) : envelopeSvg(n)) + '</div>' +
       '<div class="stack"><h1>' + E.title + '</h1><p class="lead">' + E.text + '</p></div>' +
       '<div class="spacer"></div><div class="actions"><button class="btn" id="go">' + E.button + '</button></div></section>' + footRidges();
     document.getElementById('go').onclick = function () { track('obalka_otevrena', { obalka: n }); go(next); };

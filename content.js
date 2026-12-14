@@ -118,7 +118,8 @@ window.CONTENT = {
     eyebrow: 'Obálka 3',
     title: 'Poslední část: rozbal balíček',
     text: 'Ať máš co číst, než spolu vyrazíme pod hvězdy.',
-    button: 'Otevřeno'
+    icon: 'package',
+    button: 'Rozbaleno'
   },
 
   end: {
