@@ -276,7 +276,7 @@
 
   screens.concept = function () {
     var K2 = C.concept;
-    app.innerHTML = '<section class="screen"><span class="eyebrow">' + K2.eyebrow + '</span>' +
+    app.innerHTML = '<section class="screen">' +
       '<div class="stack" style="margin-top:12px"><h1>' + K2.title + '</h1><p class="lead">' + K2.text + '</p></div>' +
       '<p style="margin-top:26px;font-weight:600">' + K2.question + '</p>' +
       '<div class="options">' + K2.options.map(function (o) {
@@ -298,7 +298,7 @@
     var E = C.end;
     var opt = C.concept.options.filter(function (o) { return o.id === state.choice; })[0];
     var msg = E.message.replace('{volba}', opt ? (opt.when || opt.title.toLowerCase()) : '');
-    app.innerHTML = '<section class="screen"><span class="eyebrow">' + E.eyebrow + '</span>' +
+    app.innerHTML = '<section class="screen">' +
       '<div class="stack" style="margin-top:12px"><h1 class="big">' + E.title + '</h1><p class="lead">' + E.text + '</p></div>' +
       '<div class="box" id="box"><h2>' + E.selfieTitle + '</h2><p class="small">' + E.selfieText + '</p>' +
       '<div id="photo"></div>' +
