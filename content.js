@@ -116,8 +116,8 @@ window.CONTENT = {
 
   envelope3: {
     eyebrow: 'Obálka 3',
-    title: 'Poslední část: rozbal balíček',
-    text: 'Ať máš co číst, než spolu vyrazíme pod hvězdy.',
+    title: 'Poslední část: rozbal balíček č. 3',
+    text: 'Něco na zimní večery, než spolu vyrazíme.',
     icon: 'package',
     button: 'Rozbaleno'
   },
