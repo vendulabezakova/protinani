@@ -109,7 +109,7 @@ window.CONTENT = {
     question: 'Kdy pojedeme? Vyber si:',
     options: [
       { id: 'jaro', title: 'Jaro', when: 'na jaře', text: 'dřív, přespíme na chatě v okolí Gruně a spojíme to s turistikou', sky: 'Na obloze: vzdálené galaxie' },
-      { id: 'leto', title: 'Léto', when: 'v létě', text: 'až noci nebudou pod\u00a010\u00a0°C, abych ve spacáku nezmrzla, a přespíme pod širákem', sky: 'Na obloze: Mléčná dráha, mlhoviny a hvězdokupy' }
+      { id: 'leto', title: 'Léto', when: 'v létě', text: 'až noci nebudou pod\u00a010\u00a0°C, aby Vendy ve spacáku nezmrzla, a přespíme pod širákem', sky: 'Na obloze: Mléčná dráha, mlhoviny a hvězdokupy' }
     ],
     button: 'Potvrdit volbu'
   },
