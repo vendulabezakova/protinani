@@ -125,7 +125,7 @@ window.CONTENT = {
   end: {
     eyebrow: 'Konec rébusu',
     title: 'Vyluštěno!',
-    text: 'Krásné Vánoce! Ať ti v novém roce všechny body vycházejí, a hlavně ten náš na Gruni.',
+    text: 'Krásné Vánoce! Vím, že dárky moc nemusíš, tak jsem ti místo klasického dárku vymyslela tuto hru. Doufám, že tě bavila aspoň trochu tak, jako mě bavilo ji pro tebe vymýšlet a chystat.',
     selfieTitle: 'Dostal ses až sem?',
     selfieText: 'Pošli jako důkaz fotku, abych věděla, že jsi dárky neotevřel bez zodpovězení otázek! 😄😘',
     selfieButton: 'Vyfotit se',
