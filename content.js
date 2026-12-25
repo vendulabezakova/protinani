@@ -20,7 +20,7 @@ window.CONTENT = {
 
   // Výsledky kontroly souřadnic (vzdálenost v km se doplní místo {km})
   check: {
-    neptun: { title: 'Samá voda', text: 'Odchylka {km} km. Nepletou se ti body?' },
+    neptun: { title: 'Samá voda', text: 'Odchylka {km} km. Body máš nejspíš dobře. Zkontroluj režim kalkulačky.' },
     uran:   { title: 'Voda',      text: 'Odchylka {km} km. Ještě to nebude ono.' },
     venuse: { title: 'Přihořívá', text: 'Odchylka {km} km. Jsi blízko, zkontroluj odečtení bodů.' },
     swapped: 'Nemáš náhodou prohozené Y a X?',
